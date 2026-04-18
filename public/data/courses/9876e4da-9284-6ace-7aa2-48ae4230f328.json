@@ -1,0 +1,20 @@
+{
+  "sourceCourseIri": "urn:uuid:3e5a9b1e-4ec8-dfe3-27cd-49af8a5a481d",
+  "courseCode": "MATH-04A",
+  "title": "Calculus I",
+  "description": "This course covers limits, continuity, differentiation and integration of algebraic and transcendental functions along with their respective applications.",
+  "labHours": null,
+  "lectureHours": null,
+  "prerequisiteText": null,
+  "prerequisites": [],
+  "rawMinUnits": 4.0,
+  "rawMaxUnits": 4.0,
+  "masterRecordId": "9876e4da-9284-6ace-7aa2-48ae4230f328",
+  "siteContentId": "059dec35-88d6-449e-ba94-c99b5d85abd0",
+  "badgeClasses": [],
+  "highSchools": null,
+  "hasCreditsForPriorLearning": false,
+  "maxUnits": 0.0,
+  "minUnits": 0.0,
+  "priorLearningCredits": []
+}

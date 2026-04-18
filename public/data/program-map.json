@@ -1,0 +1,857 @@
+{
+    "programMapId": "60baac7d-cb57-42bc-a27b-0a5be0eef1e9",
+    "siteContentId": "059dec35-88d6-449e-ba94-c99b5d85abd0",
+    "collegeId": "merced",
+    "programId": "Computer Science",
+    "programTitle": "Associate in Science for Transfer",
+    "programAward": "7894492b-97b2-233e-2441-1847f344030e",
+    "label": "to CSU",
+    "emphasis": null,
+    "termsToCompletion": 4,
+    "pathwayElements": [
+        {
+            "id": "5937efd9-68ab-484a-bab5-87720c2bf4a8",
+            "name": "Computer Programming",
+            "shortDescription": "Choose a course",
+            "requirement": {
+                "requirementType": "MAJOR_CORE"
+            },
+            "recommendedOpportunity": {
+                "type": "CHOICE",
+                "masterRecordId": "370d1c68-9f4c-49b6-951e-227073e91d3b",
+                "name": "Choose a course",
+                "description": "Choose a course from the following",
+                "term": {
+                    "customLabel": "Fall",
+                    "termNumber": 1,
+                    "year": 2025
+                },
+                "minUnits": 3.0,
+                "maxUnits": 3.0,
+                "dualRequirement": null,
+                "minHours": 0.0,
+                "maxHours": 0.0,
+                "units": -1.0,
+                "type": "CHOICE"
+            },
+            "elementAssociations": [],
+            "hasPriorLearningCredit": false
+        },
+        {
+            "id": "48411647-9628-472c-9191-2bb2c0e3e1b4",
+            "name": "MATH-04A",
+            "shortDescription": "Calculus I",
+            "requirement": {
+                "requirementType": "MAJOR_CORE"
+            },
+            "recommendedOpportunity": {
+                "type": "COURSE",
+                "term": {
+                    "customLabel": "Fall",
+                    "termNumber": 1,
+                    "year": 2025
+                },
+                "courseCode": "MATH-04A",
+                "courseName": "Calculus I",
+                "mappedCourseId": "9876e4da-9284-6ace-7aa2-48ae4230f328",
+                "hasBadge": false,
+                "recommended": true,
+                "minUnits": 4.0,
+                "maxUnits": 4.0,
+                "dualRequirement": "GEN",
+                "courseNotes": null,
+                "minHours": 0.0,
+                "maxHours": 0.0,
+                "lectureHours": null,
+                "labHours": null,
+                "units": -1.0,
+                "type": "COURSE"
+            },
+            "elementAssociations": [
+                {
+                    "elementId": "48411647-9628-472c-9191-2bb2c0e3e1b4",
+                    "type": "REQUIREMENT_OF",
+                    "associatedElementId": "87abb5e3-4f75-4858-b431-ffa24f7df4dc"
+                },
+                {
+                    "elementId": "48411647-9628-472c-9191-2bb2c0e3e1b4",
+                    "type": "REQUIREMENT_OF",
+                    "associatedElementId": "5b5beb0f-2a58-4027-bcf5-87192eba99d7"
+                },
+                {
+                    "elementId": "48411647-9628-472c-9191-2bb2c0e3e1b4",
+                    "type": "REQUIREMENT_OF",
+                    "associatedElementId": "11dc0e74-50ec-499d-abb5-fd863081b60e"
+                }
+            ],
+            "hasPriorLearningCredit": false
+        },
+        {
+            "id": "aa5f8eca-2f39-4af7-b060-1a4137514d4a",
+            "name": "ENGL-C1000 (formerly ENGL-01A)",
+            "shortDescription": "Academic Reading and Writing",
+            "requirement": {
+                "requirementType": "GENERAL_EDUCATION"
+            },
+            "recommendedOpportunity": {
+                "type": "COURSE",
+                "term": {
+                    "customLabel": "Fall",
+                    "termNumber": 1,
+                    "year": 2025
+                },
+                "courseCode": "ENGL-C1000 (formerly ENGL-01A)",
+                "courseName": "Academic Reading and Writing",
+                "mappedCourseId": "a7546da2-85c5-29ba-5ff0-0126585514d9",
+                "hasBadge": false,
+                "recommended": true,
+                "minUnits": 4.0,
+                "maxUnits": 4.0,
+                "dualRequirement": null,
+                "courseNotes": null,
+                "minHours": 0.0,
+                "maxHours": 0.0,
+                "lectureHours": null,
+                "labHours": null,
+                "units": -1.0,
+                "type": "COURSE"
+            },
+            "elementAssociations": [],
+            "hasPriorLearningCredit": false
+        },
+        {
+            "id": "0633fddc-3ceb-4b9f-9a66-d4f705b37401",
+            "name": "Oral Communication",
+            "shortDescription": "Choose a course from Area 1C.",
+            "requirement": {
+                "requirementType": "GENERAL_EDUCATION"
+            },
+            "recommendedOpportunity": {
+                "type": "CHOICE",
+                "masterRecordId": "509bf4ad-de65-4bc9-b03f-19f9c34e2f77",
+                "name": "Choose a course from Area 1C.",
+                "description": "Choose a course from Area 1C that is either 3 semesters or 4 quarter units. Program requires at least one course.",
+                "term": {
+                    "customLabel": "Fall",
+                    "termNumber": 1,
+                    "year": 2025
+                },
+                "minUnits": 3.0,
+                "maxUnits": 3.0,
+                "dualRequirement": null,
+                "minHours": 0.0,
+                "maxHours": 0.0,
+                "units": -1.0,
+                "type": "CHOICE"
+            },
+            "elementAssociations": [],
+            "hasPriorLearningCredit": false
+        },
+        {
+            "id": "2dccdd2a-6093-4ebd-95e2-7575565be06b",
+            "name": "CPSC-39",
+            "shortDescription": "Programming Concepts and Methodology II",
+            "requirement": {
+                "requirementType": "MAJOR_CORE"
+            },
+            "recommendedOpportunity": {
+                "type": "COURSE",
+                "term": {
+                    "customLabel": "Spring",
+                    "termNumber": 2,
+                    "year": 2026
+                },
+                "courseCode": "CPSC-39",
+                "courseName": "Programming Concepts and Methodology II",
+                "mappedCourseId": "339d80e8-a858-b7ff-a433-b7e0badd96d0",
+                "hasBadge": false,
+                "recommended": true,
+                "minUnits": 4.0,
+                "maxUnits": 4.0,
+                "dualRequirement": null,
+                "courseNotes": null,
+                "minHours": 0.0,
+                "maxHours": 0.0,
+                "lectureHours": 54.0,
+                "labHours": 54.0,
+                "units": -1.0,
+                "type": "COURSE"
+            },
+            "elementAssociations": [],
+            "hasPriorLearningCredit": false
+        },
+        {
+            "id": "87abb5e3-4f75-4858-b431-ffa24f7df4dc",
+            "name": "MATH-04B",
+            "shortDescription": "Calculus II",
+            "requirement": {
+                "requirementType": "MAJOR_CORE"
+            },
+            "recommendedOpportunity": {
+                "type": "COURSE",
+                "term": {
+                    "customLabel": "Spring",
+                    "termNumber": 2,
+                    "year": 2026
+                },
+                "courseCode": "MATH-04B",
+                "courseName": "Calculus II",
+                "mappedCourseId": "c4475627-1147-c215-cb78-2b74480682e4",
+                "hasBadge": false,
+                "recommended": true,
+                "minUnits": 4.0,
+                "maxUnits": 4.0,
+                "dualRequirement": null,
+                "courseNotes": null,
+                "minHours": 0.0,
+                "maxHours": 0.0,
+                "lectureHours": null,
+                "labHours": null,
+                "units": -1.0,
+                "type": "COURSE"
+            },
+            "elementAssociations": [
+                {
+                    "elementId": "87abb5e3-4f75-4858-b431-ffa24f7df4dc",
+                    "type": "REQUIRES",
+                    "associatedElementId": "48411647-9628-472c-9191-2bb2c0e3e1b4"
+                }
+            ],
+            "hasPriorLearningCredit": false
+        },
+        {
+            "id": "5b5beb0f-2a58-4027-bcf5-87192eba99d7",
+            "name": "PHYS-04A",
+            "shortDescription": "Physics I",
+            "requirement": {
+                "requirementType": "MAJOR_CORE"
+            },
+            "recommendedOpportunity": {
+                "type": "COURSE",
+                "term": {
+                    "customLabel": "Spring",
+                    "termNumber": 2,
+                    "year": 2026
+                },
+                "courseCode": "PHYS-04A",
+                "courseName": "Physics I",
+                "mappedCourseId": "1969b49c-55f5-999a-2877-e68aa1729780",
+                "hasBadge": false,
+                "recommended": true,
+                "minUnits": 4.0,
+                "maxUnits": 4.0,
+                "dualRequirement": "GEN",
+                "courseNotes": null,
+                "minHours": 0.0,
+                "maxHours": 0.0,
+                "lectureHours": null,
+                "labHours": null,
+                "units": -1.0,
+                "type": "COURSE"
+            },
+            "elementAssociations": [
+                {
+                    "elementId": "5b5beb0f-2a58-4027-bcf5-87192eba99d7",
+                    "type": "REQUIRES",
+                    "associatedElementId": "48411647-9628-472c-9191-2bb2c0e3e1b4"
+                }
+            ],
+            "hasPriorLearningCredit": false
+        },
+        {
+            "id": "aac2f777-db93-4228-b431-6e82eb28c1ad",
+            "name": "Critical Thinking and Composition",
+            "shortDescription": "Choose a course from Area 1B.",
+            "requirement": {
+                "requirementType": "GENERAL_EDUCATION"
+            },
+            "recommendedOpportunity": {
+                "type": "CHOICE",
+                "masterRecordId": "ad910c9e-823d-4937-a5f9-8f5124a578fc",
+                "name": "Choose a course from Area 1B.",
+                "description": "Choose a course from Area 1B that is either 3 semesters or 4 quarter units. Program requires at least one course.",
+                "term": {
+                    "customLabel": "Spring",
+                    "termNumber": 2,
+                    "year": 2026
+                },
+                "minUnits": 3.0,
+                "maxUnits": 3.0,
+                "dualRequirement": null,
+                "minHours": 0.0,
+                "maxHours": 0.0,
+                "units": -1.0,
+                "type": "CHOICE"
+            },
+            "elementAssociations": [],
+            "hasPriorLearningCredit": false
+        },
+        {
+            "id": "493c103c-d49d-4775-a424-8c534298ec76",
+            "name": "CPSC-42",
+            "shortDescription": "Computer Architecture and Organization",
+            "requirement": {
+                "requirementType": "MAJOR_CORE"
+            },
+            "recommendedOpportunity": {
+                "type": "COURSE",
+                "term": {
+                    "customLabel": "Fall",
+                    "termNumber": 3,
+                    "year": 2026
+                },
+                "courseCode": "CPSC-42",
+                "courseName": "Computer Architecture and Organization",
+                "mappedCourseId": "ccf3df06-8747-8a2a-9076-9cc5e882fcdb",
+                "hasBadge": false,
+                "recommended": true,
+                "minUnits": 3.0,
+                "maxUnits": 3.0,
+                "dualRequirement": null,
+                "courseNotes": null,
+                "minHours": 0.0,
+                "maxHours": 0.0,
+                "lectureHours": 36.0,
+                "labHours": 54.0,
+                "units": -1.0,
+                "type": "COURSE"
+            },
+            "elementAssociations": [],
+            "hasPriorLearningCredit": false
+        },
+        {
+            "id": "f4efe67f-5722-46d4-8790-36d7fb8fdb5b",
+            "name": "PHYS-04B or CHEM-04A",
+            "shortDescription": "Choose a course",
+            "requirement": {
+                "requirementType": "MAJOR_CORE"
+            },
+            "recommendedOpportunity": {
+                "type": "CHOICE",
+                "masterRecordId": "f69560af-639c-4f17-bc76-4dd193a5d616",
+                "name": "Choose a course",
+                "description": "Choose a course from the following",
+                "term": {
+                    "customLabel": "Fall",
+                    "termNumber": 3,
+                    "year": 2026
+                },
+                "minUnits": 4.0,
+                "maxUnits": 4.0,
+                "dualRequirement": null,
+                "minHours": 0.0,
+                "maxHours": 0.0,
+                "units": -1.0,
+                "type": "CHOICE"
+            },
+            "elementAssociations": [],
+            "hasPriorLearningCredit": false
+        },
+        {
+            "id": "69f78298-bec2-492b-8a5c-fa5e532c1f21",
+            "name": "Arts",
+            "shortDescription": "Choose a course from Area 3A.",
+            "requirement": {
+                "requirementType": "GENERAL_EDUCATION"
+            },
+            "recommendedOpportunity": {
+                "type": "CHOICE",
+                "masterRecordId": "1263d034-6309-4129-918f-ee4a92a483c8",
+                "name": "Choose a course from Area 3A.",
+                "description": "Choose a course from Area 3A that is either 3 semesters or 4 quarter units. Program requires at least one course from Area 3A.",
+                "term": {
+                    "customLabel": "Fall",
+                    "termNumber": 3,
+                    "year": 2026
+                },
+                "minUnits": 3.0,
+                "maxUnits": 3.0,
+                "dualRequirement": null,
+                "minHours": 0.0,
+                "maxHours": 0.0,
+                "units": -1.0,
+                "type": "CHOICE"
+            },
+            "elementAssociations": [],
+            "hasPriorLearningCredit": false
+        },
+        {
+            "id": "1dc47096-d5b3-4c05-a2ed-cba808940ce4",
+            "name": "Humanities",
+            "shortDescription": "Choose a course from Area 3B.",
+            "requirement": {
+                "requirementType": "GENERAL_EDUCATION"
+            },
+            "recommendedOpportunity": {
+                "type": "CHOICE",
+                "masterRecordId": "b816a622-5a0e-4126-9b2b-be3954143f6d",
+                "name": "Choose a course from Area 3B.",
+                "description": "Choose a course from Area 3B that is either 3 semesters or 4 quarter units. Program requires at least one course from Area 3B.",
+                "term": {
+                    "customLabel": "Fall",
+                    "termNumber": 3,
+                    "year": 2026
+                },
+                "minUnits": 3.0,
+                "maxUnits": 3.0,
+                "dualRequirement": null,
+                "minHours": 0.0,
+                "maxHours": 0.0,
+                "units": -1.0,
+                "type": "CHOICE"
+            },
+            "elementAssociations": [],
+            "hasPriorLearningCredit": false
+        },
+        {
+            "id": "7d0ba6a7-5596-4c30-aaae-6084b24f3173",
+            "name": "Social and Behavioral Sciences",
+            "shortDescription": "Choose a course from Area 4.",
+            "requirement": {
+                "requirementType": "GENERAL_EDUCATION"
+            },
+            "recommendedOpportunity": {
+                "type": "CHOICE",
+                "masterRecordId": "276f33f0-3591-4303-b655-756bbaa241ad",
+                "name": "Choose a course from Area 4.",
+                "description": "Choose a course from Area 4. Program requires at least two courses in at least two different subject areas totaling either 6 semesters or 8 quarter units.",
+                "term": {
+                    "customLabel": "Fall",
+                    "termNumber": 3,
+                    "year": 2026
+                },
+                "minUnits": 3.0,
+                "maxUnits": 3.0,
+                "dualRequirement": null,
+                "minHours": 0.0,
+                "maxHours": 0.0,
+                "units": -1.0,
+                "type": "CHOICE"
+            },
+            "elementAssociations": [],
+            "hasPriorLearningCredit": false
+        },
+        {
+            "id": "11dc0e74-50ec-499d-abb5-fd863081b60e",
+            "name": "CPSC-07",
+            "shortDescription": "Discrete Structures",
+            "requirement": {
+                "requirementType": "MAJOR_CORE"
+            },
+            "recommendedOpportunity": {
+                "type": "COURSE",
+                "term": {
+                    "customLabel": "Spring",
+                    "termNumber": 4,
+                    "year": 2027
+                },
+                "courseCode": "CPSC-07",
+                "courseName": "Discrete Structures",
+                "mappedCourseId": "ebe85a2a-38f0-d1e0-0c7e-1f88ad3b73b4",
+                "hasBadge": false,
+                "recommended": true,
+                "minUnits": 3.0,
+                "maxUnits": 3.0,
+                "dualRequirement": null,
+                "courseNotes": null,
+                "minHours": 0.0,
+                "maxHours": 0.0,
+                "lectureHours": 45.0,
+                "labHours": 27.0,
+                "units": -1.0,
+                "type": "COURSE"
+            },
+            "elementAssociations": [
+                {
+                    "elementId": "11dc0e74-50ec-499d-abb5-fd863081b60e",
+                    "type": "REQUIRES",
+                    "associatedElementId": "48411647-9628-472c-9191-2bb2c0e3e1b4"
+                }
+            ],
+            "hasPriorLearningCredit": false
+        },
+        {
+            "id": "16e982f3-60bf-4113-b9e3-abf9fea85564",
+            "name": "Biological Sciences",
+            "shortDescription": "Choose a course from Area 5B.",
+            "requirement": {
+                "requirementType": "GENERAL_EDUCATION"
+            },
+            "recommendedOpportunity": {
+                "type": "CHOICE",
+                "masterRecordId": "3ea4dd7d-b1b0-4776-8084-90446cc56ec0",
+                "name": "Choose a course from Area 5B.",
+                "description": "Choose a course from Area 5B that is either 3 semesters or 4 quarter units. Program requires at least one course from Area 5B.",
+                "term": {
+                    "customLabel": "Spring",
+                    "termNumber": 4,
+                    "year": 2027
+                },
+                "minUnits": 3.0,
+                "maxUnits": 3.0,
+                "dualRequirement": null,
+                "minHours": 0.0,
+                "maxHours": 0.0,
+                "units": -1.0,
+                "type": "CHOICE"
+            },
+            "elementAssociations": [],
+            "hasPriorLearningCredit": false
+        },
+        {
+            "id": "0896ece5-a4fb-4bad-8d43-8e227f121728",
+            "name": "Social and Behavioral Sciences",
+            "shortDescription": "Choose a course from Area 4.",
+            "requirement": {
+                "requirementType": "GENERAL_EDUCATION"
+            },
+            "recommendedOpportunity": {
+                "type": "CHOICE",
+                "masterRecordId": "af5e53de-b656-4d6c-af42-500b0f045238",
+                "name": "Choose a course from Area 4.",
+                "description": "Choose a course from Area 4. Program requires at least two courses in at least two different subject areas totaling either 6 semesters or 8 quarter units.",
+                "term": {
+                    "customLabel": "Spring",
+                    "termNumber": 4,
+                    "year": 2027
+                },
+                "minUnits": 3.0,
+                "maxUnits": 3.0,
+                "dualRequirement": null,
+                "minHours": 0.0,
+                "maxHours": 0.0,
+                "units": -1.0,
+                "type": "CHOICE"
+            },
+            "elementAssociations": [],
+            "hasPriorLearningCredit": false
+        },
+        {
+            "id": "6951192d-1db1-4cef-9fac-ab8ed0b9d73f",
+            "name": "Ethnic Studies",
+            "shortDescription": "Choose a course from Area 6.",
+            "requirement": {
+                "requirementType": "GENERAL_EDUCATION"
+            },
+            "recommendedOpportunity": {
+                "type": "CHOICE",
+                "masterRecordId": "8a7fcf77-6ae6-4eb8-96c6-7e723a6c324e",
+                "name": "Choose a course from Area 6.",
+                "description": "Choose a course from Area 6 that is either 3 semesters or 4 quarter units. This course must be in ethnic studies or in a similar field provided that the course is cross-listed with ethnic studies.",
+                "term": {
+                    "customLabel": "Spring",
+                    "termNumber": 4,
+                    "year": 2027
+                },
+                "minUnits": 3.0,
+                "maxUnits": 3.0,
+                "dualRequirement": null,
+                "minHours": 0.0,
+                "maxHours": 0.0,
+                "units": -1.0,
+                "type": "CHOICE"
+            },
+            "elementAssociations": [],
+            "hasPriorLearningCredit": false
+        },
+        {
+            "id": "b5522472-4a50-41e2-a87a-d600d0549933",
+            "name": "CSU Transferable Course",
+            "shortDescription": "Choose a course",
+            "requirement": {
+                "requirementType": "ELECTIVE"
+            },
+            "recommendedOpportunity": {
+                "type": "CHOICE",
+                "masterRecordId": "2660bba3-3851-47a8-bd18-a98277296f86",
+                "name": "Choose a course",
+                "description": "Choose one of the following",
+                "term": {
+                    "customLabel": "Spring",
+                    "termNumber": 4,
+                    "year": 2027
+                },
+                "minUnits": 3.0,
+                "maxUnits": 3.0,
+                "dualRequirement": null,
+                "minHours": 0.0,
+                "maxHours": 0.0,
+                "units": -1.0,
+                "type": "CHOICE"
+            },
+            "elementAssociations": [],
+            "hasPriorLearningCredit": false
+        }
+    ],
+    "layout": {
+        "type": "TERM_AND_REQUIREMENT_TYPE",
+        "termColumns": [
+            {
+                "cards": [
+                    {
+                        "type": "PATHWAY_ELEMENT_CARD",
+                        "pathwayElementId": "5937efd9-68ab-484a-bab5-87720c2bf4a8",
+                        "type": "PATHWAY_ELEMENT_CARD"
+                    },
+                    {
+                        "type": "PATHWAY_ELEMENT_CARD",
+                        "pathwayElementId": "48411647-9628-472c-9191-2bb2c0e3e1b4",
+                        "type": "PATHWAY_ELEMENT_CARD"
+                    },
+                    {
+                        "type": "SPACER_CARD",
+                        "type": "SPACER_CARD"
+                    },
+                    {
+                        "type": "PATHWAY_ELEMENT_CARD",
+                        "pathwayElementId": "aa5f8eca-2f39-4af7-b060-1a4137514d4a",
+                        "type": "PATHWAY_ELEMENT_CARD"
+                    },
+                    {
+                        "type": "PATHWAY_ELEMENT_CARD",
+                        "pathwayElementId": "0633fddc-3ceb-4b9f-9a66-d4f705b37401",
+                        "type": "PATHWAY_ELEMENT_CARD"
+                    },
+                    {
+                        "type": "SPACER_CARD",
+                        "type": "SPACER_CARD"
+                    },
+                    {
+                        "type": "SPACER_CARD",
+                        "type": "SPACER_CARD"
+                    }
+                ],
+                "term": {
+                    "customLabel": "Fall",
+                    "termNumber": 1,
+                    "year": 2025
+                },
+                "empty": false
+            },
+            {
+                "cards": [
+                    {
+                        "type": "PATHWAY_ELEMENT_CARD",
+                        "pathwayElementId": "2dccdd2a-6093-4ebd-95e2-7575565be06b",
+                        "type": "PATHWAY_ELEMENT_CARD"
+                    },
+                    {
+                        "type": "PATHWAY_ELEMENT_CARD",
+                        "pathwayElementId": "87abb5e3-4f75-4858-b431-ffa24f7df4dc",
+                        "type": "PATHWAY_ELEMENT_CARD"
+                    },
+                    {
+                        "type": "PATHWAY_ELEMENT_CARD",
+                        "pathwayElementId": "5b5beb0f-2a58-4027-bcf5-87192eba99d7",
+                        "type": "PATHWAY_ELEMENT_CARD"
+                    },
+                    {
+                        "type": "PATHWAY_ELEMENT_CARD",
+                        "pathwayElementId": "aac2f777-db93-4228-b431-6e82eb28c1ad",
+                        "type": "PATHWAY_ELEMENT_CARD"
+                    },
+                    {
+                        "type": "SPACER_CARD",
+                        "type": "SPACER_CARD"
+                    },
+                    {
+                        "type": "SPACER_CARD",
+                        "type": "SPACER_CARD"
+                    },
+                    {
+                        "type": "SPACER_CARD",
+                        "type": "SPACER_CARD"
+                    }
+                ],
+                "term": {
+                    "customLabel": "Spring",
+                    "termNumber": 2,
+                    "year": 2026
+                },
+                "empty": false
+            },
+            {
+                "cards": [
+                    {
+                        "type": "PATHWAY_ELEMENT_CARD",
+                        "pathwayElementId": "493c103c-d49d-4775-a424-8c534298ec76",
+                        "type": "PATHWAY_ELEMENT_CARD"
+                    },
+                    {
+                        "type": "PATHWAY_ELEMENT_CARD",
+                        "pathwayElementId": "f4efe67f-5722-46d4-8790-36d7fb8fdb5b",
+                        "type": "PATHWAY_ELEMENT_CARD"
+                    },
+                    {
+                        "type": "SPACER_CARD",
+                        "type": "SPACER_CARD"
+                    },
+                    {
+                        "type": "PATHWAY_ELEMENT_CARD",
+                        "pathwayElementId": "69f78298-bec2-492b-8a5c-fa5e532c1f21",
+                        "type": "PATHWAY_ELEMENT_CARD"
+                    },
+                    {
+                        "type": "PATHWAY_ELEMENT_CARD",
+                        "pathwayElementId": "1dc47096-d5b3-4c05-a2ed-cba808940ce4",
+                        "type": "PATHWAY_ELEMENT_CARD"
+                    },
+                    {
+                        "type": "PATHWAY_ELEMENT_CARD",
+                        "pathwayElementId": "7d0ba6a7-5596-4c30-aaae-6084b24f3173",
+                        "type": "PATHWAY_ELEMENT_CARD"
+                    },
+                    {
+                        "type": "SPACER_CARD",
+                        "type": "SPACER_CARD"
+                    }
+                ],
+                "term": {
+                    "customLabel": "Fall",
+                    "termNumber": 3,
+                    "year": 2026
+                },
+                "empty": false
+            },
+            {
+                "cards": [
+                    {
+                        "type": "PATHWAY_ELEMENT_CARD",
+                        "pathwayElementId": "11dc0e74-50ec-499d-abb5-fd863081b60e",
+                        "type": "PATHWAY_ELEMENT_CARD"
+                    },
+                    {
+                        "type": "SPACER_CARD",
+                        "type": "SPACER_CARD"
+                    },
+                    {
+                        "type": "SPACER_CARD",
+                        "type": "SPACER_CARD"
+                    },
+                    {
+                        "type": "PATHWAY_ELEMENT_CARD",
+                        "pathwayElementId": "16e982f3-60bf-4113-b9e3-abf9fea85564",
+                        "type": "PATHWAY_ELEMENT_CARD"
+                    },
+                    {
+                        "type": "PATHWAY_ELEMENT_CARD",
+                        "pathwayElementId": "0896ece5-a4fb-4bad-8d43-8e227f121728",
+                        "type": "PATHWAY_ELEMENT_CARD"
+                    },
+                    {
+                        "type": "PATHWAY_ELEMENT_CARD",
+                        "pathwayElementId": "6951192d-1db1-4cef-9fac-ab8ed0b9d73f",
+                        "type": "PATHWAY_ELEMENT_CARD"
+                    },
+                    {
+                        "type": "PATHWAY_ELEMENT_CARD",
+                        "pathwayElementId": "b5522472-4a50-41e2-a87a-d600d0549933",
+                        "type": "PATHWAY_ELEMENT_CARD"
+                    }
+                ],
+                "term": {
+                    "customLabel": "Spring",
+                    "termNumber": 4,
+                    "year": 2027
+                },
+                "empty": false
+            }
+        ],
+        "type": "TERM_AND_REQUIREMENT_TYPE"
+    },
+    "missingPrerequisites": [
+        {
+            "masterRecordId": "378c791c-2306-d9b1-d5f4-fae75d8cfbcc",
+            "courseCode": "CPSC-06",
+            "title": "Programming Concepts and Methodology I",
+            "hasBadge": false,
+            "minUnits": 3.0,
+            "maxUnits": 3.0,
+            "courseMinUnits": -1.0,
+            "courseMaxUnits": -1.0
+        },
+        {
+            "masterRecordId": "35449f0c-8b77-678d-ad41-e735d93623b2",
+            "courseCode": "CPSC-14",
+            "title": "C++ Programming",
+            "hasBadge": false,
+            "minUnits": 3.0,
+            "maxUnits": 3.0,
+            "courseMinUnits": -1.0,
+            "courseMaxUnits": -1.0
+        },
+        {
+            "masterRecordId": "cbc8afd3-ec46-6102-ae3a-9839867c9d94",
+            "courseCode": "ENGR-14",
+            "title": "C++ Programming",
+            "hasBadge": false,
+            "minUnits": 3.0,
+            "maxUnits": 3.0,
+            "courseMinUnits": -1.0,
+            "courseMaxUnits": -1.0
+        },
+        {
+            "masterRecordId": "378c791c-2306-d9b1-d5f4-fae75d8cfbcc",
+            "courseCode": "CPSC-06",
+            "title": "Programming Concepts and Methodology I",
+            "hasBadge": false,
+            "minUnits": 3.0,
+            "maxUnits": 3.0,
+            "courseMinUnits": -1.0,
+            "courseMaxUnits": -1.0
+        },
+        {
+            "masterRecordId": "35449f0c-8b77-678d-ad41-e735d93623b2",
+            "courseCode": "CPSC-14",
+            "title": "C++ Programming",
+            "hasBadge": false,
+            "minUnits": 3.0,
+            "maxUnits": 3.0,
+            "courseMinUnits": -1.0,
+            "courseMaxUnits": -1.0
+        },
+        {
+            "masterRecordId": "cbc8afd3-ec46-6102-ae3a-9839867c9d94",
+            "courseCode": "ENGR-14",
+            "title": "C++ Programming",
+            "hasBadge": false,
+            "minUnits": 3.0,
+            "maxUnits": 3.0,
+            "courseMinUnits": -1.0,
+            "courseMaxUnits": -1.0
+        },
+        {
+            "masterRecordId": "378c791c-2306-d9b1-d5f4-fae75d8cfbcc",
+            "courseCode": "CPSC-06",
+            "title": "Programming Concepts and Methodology I",
+            "hasBadge": false,
+            "minUnits": 3.0,
+            "maxUnits": 3.0,
+            "courseMinUnits": -1.0,
+            "courseMaxUnits": -1.0
+        },
+        {
+            "masterRecordId": "35449f0c-8b77-678d-ad41-e735d93623b2",
+            "courseCode": "CPSC-14",
+            "title": "C++ Programming",
+            "hasBadge": false,
+            "minUnits": 3.0,
+            "maxUnits": 3.0,
+            "courseMinUnits": -1.0,
+            "courseMaxUnits": -1.0
+        },
+        {
+            "masterRecordId": "cbc8afd3-ec46-6102-ae3a-9839867c9d94",
+            "courseCode": "ENGR-14",
+            "title": "C++ Programming",
+            "hasBadge": false,
+            "minUnits": 3.0,
+            "maxUnits": 3.0,
+            "courseMinUnits": -1.0,
+            "courseMaxUnits": -1.0
+        }
+    ],
+    "defaultMap": true,
+    "hideYears": true,
+    "nonCreditAward": false
+}
